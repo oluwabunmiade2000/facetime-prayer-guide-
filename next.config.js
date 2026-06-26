@@ -7,7 +7,7 @@
 //  Example: if your repo is github.com/yourname/my-prayer-app
 //  then set: basePath: '/my-prayer-app'
 // ============================================================
-const repoName = "facetime-prayer-guide";
+const repoName = "facetime-prayer-guide-";
 
 const nextConfig = {
   output: "export",          // Static HTML export — no server needed
