@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a0f2e;
+  --navy-mid: #111a45;
+  --navy-card: #16205a;
+  --gold: #c9a84c;
+  --gold-light: #e8c96d;
+  --gold-pale: #fdf3dc;
+  --cream: #faf7f0;
+  --cream-mid: #f0e8d8;
+  --purple: #3d2b6e;
+  --purple-light: #6b4fa0;
+  --text-light: #e8e0d0;
+  --text-muted: #9b93a8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--navy);
+  color: var(--cream);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Utility classes ── */
+.font-playfair { font-family: "Playfair Display", Georgia, serif; }
+
+.text-gold { color: var(--gold); }
+.text-gold-light { color: var(--gold-light); }
+.text-cream { color: var(--cream); }
+.text-light-muted { color: var(--text-light); }
+.text-muted-custom { color: var(--text-muted); }
+
+.bg-navy { background-color: var(--navy); }
+.bg-navy-mid { background-color: var(--navy-mid); }
+.bg-navy-card { background-color: var(--navy-card); }
+
+/* ── Gold ornament divider ── */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0 20px;
+}
+.ornament-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(201,168,76,0.4));
+}
+.ornament-line.reverse {
+  background: linear-gradient(to left, transparent, rgba(201,168,76,0.4));
+}
+.ornament-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* ── Section eyebrow label ── */
+.section-eyebrow {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+/* ── Station card colors ── */
+.station-gold  { background: linear-gradient(135deg, #b8860b, #daa520); }
+.station-blue  { background: linear-gradient(135deg, #1a3a6b, #2d6bb8); }
+.station-green { background: linear-gradient(135deg, #2d6b4a, #3d9b6a); }
+.station-purple{ background: linear-gradient(135deg, #6b2d4a, #9b3d6a); }
